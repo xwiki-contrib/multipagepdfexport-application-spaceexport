@@ -55,7 +55,7 @@
     <dependency>
       <groupId>org.xwiki.contrib</groupId>
       <artifactId>xwiki-multipagepdfexport</artifactId>
-      <version>1.0</version>
+      <version>1.2.2</version>
     </dependency>
     <!-- Adding hierarchy macro as dependency since this application uses the 
          hierarchy macro and EM needs to find it related. -->
